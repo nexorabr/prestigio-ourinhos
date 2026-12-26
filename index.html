@@ -1,0 +1,128 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Padaria e Confeitaria Prestígio · Ourinhos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Albert+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--noite:#0c1836;--azul:#1b3566;--laranja:#e08a35;--lar-esc:#9a4d0d;--verm:#c8312b;--creme:#f8f0e3;--tinta:#1a1a24;--m:clamp(20px,5vw,64px)}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:'Albert Sans',sans-serif;background:var(--creme);color:var(--tinta);font-size:17px;line-height:1.55}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Rozha One',serif;font-weight:400;line-height:1.08}
+section,footer{padding:72px var(--m)}
+.in{max-width:1180px;margin:0 auto}
+.lab{display:block;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;margin-bottom:14px}
+.bt,.bt2{display:inline-block;padding:15px 26px;font-weight:700;text-decoration:none;border-radius:4px;font-size:16px}
+.bt{background:var(--laranja);color:#1a0d02}
+.bt2{border:2px solid var(--creme);color:var(--creme)}
+.toldo{height:26px;background:repeating-linear-gradient(90deg,var(--laranja) 0 44px,#f4c58a 44px 88px)}
+.top{background:var(--noite);color:var(--creme);padding:0;display:grid;grid-template-columns:minmax(0,1fr);}
+.top .ph img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.top .tx{padding:40px var(--m) 56px}
+.top h1{font-size:clamp(40px,11vw,92px);margin-bottom:18px}
+.top h1 em{font-style:normal;color:var(--laranja)}
+.top p{max-width:520px;margin-bottom:26px;color:#e6dcc9}
+.top .bs{display:flex;gap:12px;flex-wrap:wrap}
+@media(min-width:900px){.top{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);min-height:min(88vh,820px)}.top .tx{grid-column:1;grid-row:1;align-self:center;padding:60px var(--m)}.top .ph{grid-column:2;grid-row:1}.top .ph img{height:100%;aspect-ratio:auto}}
+.nota{background:var(--laranja);color:#1a0d02;padding:22px var(--m);text-align:center;font-weight:700;font-size:18px}
+.nota b{font-family:'Rozha One';font-size:34px;font-weight:400;margin-right:8px;vertical-align:-3px}
+.vit h2,.loja h2,.gal h2,.dep h2,.ped h2,.duv h2,.hor h2{font-size:clamp(32px,7vw,56px);margin-bottom:34px}
+.vit .lab{color:var(--lar-esc)}
+.grid{display:grid;gap:26px;grid-template-columns:minmax(0,1fr)}
+.it{background:#fff;border-radius:4px;overflow:hidden;box-shadow:6px 6px 0 var(--noite);display:flex;flex-direction:column;min-width:0}
+.it .pic img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.it .tx{padding:22px 22px 26px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.it .n{font-family:'Rozha One';color:var(--verm);font-size:20px}
+.it h3{font-size:28px}
+.it p{color:#43434f}
+@media(min-width:700px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.it:last-child{grid-column:1/-1;flex-direction:row}.it:last-child .pic{flex:1.2}.it:last-child .tx{flex:1;justify-content:center}.it:last-child .pic img{height:100%}}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.it:last-child{grid-column:span 1;flex-direction:column}.it:nth-child(4){grid-column:span 1}}
+.loja{background:var(--azul);color:var(--creme)}
+.loja .lab{color:var(--laranja)}
+.loja .duo{display:grid;gap:22px;grid-template-columns:minmax(0,1fr)}
+.loja img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+.loja p{max-width:560px;margin-top:6px;color:#dfe6f5}
+@media(min-width:800px){.loja .duo{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.frase{background:var(--verm);color:var(--creme);padding:64px var(--m);text-align:center}
+.frase p{font-family:'Rozha One';font-size:clamp(28px,6vw,52px);line-height:1.15;max-width:900px;margin:0 auto}
+.gal .gg{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.gal img{width:100%;height:100%;aspect-ratio:1;object-fit:cover;border-radius:4px}
+.gal .gg>:first-child{grid-column:1/-1}.gal .gg>:first-child img{aspect-ratio:16/10}
+@media(min-width:800px){.gal .gg{grid-template-columns:repeat(4,minmax(0,1fr))}.gal .gg>:first-child{grid-column:span 2;grid-row:span 2}.gal .gg>:first-child img{aspect-ratio:auto}}
+.dep{background:var(--noite);color:var(--creme)}
+.dep .lab{color:var(--laranja)}
+.dep .dd{display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}
+figure{border:2px solid var(--laranja);padding:26px;border-radius:4px}
+blockquote{font-family:'Rozha One';font-size:24px;line-height:1.25;margin-bottom:16px}
+figcaption{color:#f1c590;font-weight:700;font-size:15px}
+@media(min-width:800px){.dep .dd{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.ped{background:var(--laranja)}
+.ped .lab{color:#4a2300}
+form{background:var(--creme);padding:28px;border-radius:4px;max-width:680px;box-shadow:8px 8px 0 var(--noite)}
+fieldset{border:0;padding:0;margin-bottom:18px}legend{font-weight:700;margin-bottom:10px}
+fieldset label{display:block;padding:13px 16px;border:2px solid var(--noite);border-radius:4px;margin-bottom:8px;cursor:pointer;font-weight:500}
+fieldset label input{margin-right:10px;accent-color:var(--verm)}
+label:has(input[type=checkbox]:checked){background:var(--noite);color:var(--creme)}
+label:has(:focus-visible){outline:3px solid var(--verm);outline-offset:2px}
+form>label{display:block;font-weight:700;margin-bottom:6px}
+input[type=text]{width:100%;padding:13px;border:2px solid var(--noite);border-radius:4px;font:inherit;margin-bottom:16px}
+[data-msg]{background:#fff;border-left:5px solid var(--verm);padding:14px;margin-bottom:18px;font-size:15px}
+form .bt{background:var(--noite);color:var(--creme)}
+.duv details{border-bottom:2px solid var(--noite);padding:18px 0;max-width:780px}
+.duv summary{font-weight:700;font-size:19px;cursor:pointer}
+.duv details p{margin-top:10px;color:#43434f}
+.hor{background:var(--noite);color:var(--creme);padding-bottom:calc(72px + 80px)}
+.hor .lab{color:var(--laranja)}
+.hor .cx{display:grid;gap:34px;grid-template-columns:minmax(0,1fr)}
+.hor table{border-collapse:collapse;width:100%;max-width:440px}
+.hor td{padding:10px 0;border-bottom:1px solid #34456f}.hor td:last-child{text-align:right;font-weight:700;color:var(--laranja)}
+.hor address{font-style:normal;margin-bottom:20px}
+@media(min-width:800px){.hor .cx{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:20;text-align:center;transform:translateY(170%);transition:transform .35s cubic-bezier(.23,1,.32,1);box-shadow:0 6px 20px #0006}
+.fixo.on{transform:none}
+@media(min-width:900px){.fixo{left:auto;right:24px;width:auto}}
+</style></head><body>
+<header class="top">
+<div class="ph"><img src="img/flow-sand.jpg" alt="Sanduíche na chapa cortado ao meio" data-abre="0" fetchpriority="high"></div>
+<div class="tx"><span class="lab" data-abre="1" style="color:var(--laranja)">Padaria e Confeitaria · Ourinhos</span>
+<h1 data-abre="2">Padaria <em>Prestígio</em></h1>
+<p data-abre="3">Salgados, doces e sanduíche na chapa, do balcão da Vila São José. Escolha o que quer e peça pelo WhatsApp.</p>
+<div class="bs" data-abre="4"><a data-btn class="bt" href="https://wa.me/5514997660475?text=Oi%2C%20Prest%C3%ADgio!%20Vim%20pelo%20site." target="_blank" rel="noopener">Pedir no WhatsApp</a><a data-btn class="bt2" href="#vitrine">Ver o que tem</a></div></div>
+</header>
+<div class="toldo"></div>
+<div class="nota"><b>4,6</b> nota no Google · 135 avaliações</div>
+<section class="vit" id="vitrine"><div class="in"><span class="lab">Da vitrine</span><h2>O que tem no balcão</h2>
+<div class="grid"><article class="it" data-entra="sobe"><div class="pic"><img src="img/flow-sand.jpg" alt="Sanduíche na chapa cortado ao meio" loading="lazy"></div><div class="tx"><span class="n">01</span><h3>Sanduíche na chapa</h3><p>Pão tostado, ovo, hambúrguer, presunto e alface. Vem cortado ao meio.</p><a data-btn class="bt" href="https://wa.me/5514997660475?text=Oi%2C%20Prest%C3%ADgio%21%20Vim%20pelo%20site%20e%20quero%20pedir%20o%20sandu%C3%ADche%20na%20chapa.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="it" data-entra="sobe"><div class="pic"><img src="img/flow-prato.jpg" alt="Tigela com carne, tomate, ovo e molho" loading="lazy"></div><div class="tx"><span class="n">02</span><h3>Prato com ovo e molho</h3><p>Carne e tomate em cubos, presunto, ovo e um creme por cima, servido na tigela.</p><a data-btn class="bt" href="https://wa.me/5514997660475?text=Oi%2C%20Prest%C3%ADgio%21%20Vim%20pelo%20site%20e%20quero%20pedir%20o%20prato%20com%20ovo%20e%20molho.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="it" data-entra="sobe"><div class="pic"><img src="img/vit-a.jpg" alt="Salgadinhos dourados na vitrine" loading="lazy"></div><div class="tx"><span class="n">03</span><h3>Salgadinhos</h3><p>Salgados pequenos, dourados, nas bandejas da vitrine.</p><a data-btn class="bt" href="https://wa.me/5514997660475?text=Oi%2C%20Prest%C3%ADgio%21%20Vim%20pelo%20site%20e%20quero%20pedir%20salgadinhos.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="it" data-entra="sobe"><div class="pic"><img src="img/vit-b.jpg" alt="Bandejas de doces na vitrine" loading="lazy"></div><div class="tx"><span class="n">04</span><h3>Doces e tortinhas</h3><p>Bandejas de doces e massas folhadas, uma ao lado da outra no balcão.</p><a data-btn class="bt" href="https://wa.me/5514997660475?text=Oi%2C%20Prest%C3%ADgio%21%20Vim%20pelo%20site%20e%20quero%20pedir%20doces.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="it" data-entra="sobe"><div class="pic"><img src="img/vit-c.jpg" alt="Balcão de vidro cheio" loading="lazy"></div><div class="tx"><span class="n">05</span><h3>O balcão inteiro</h3><p>Do salgado ao doce, o balcão de vidro tem de tudo um pouco.</p><a data-btn class="bt" href="https://wa.me/5514997660475?text=Oi%2C%20Prest%C3%ADgio%21%20Vim%20pelo%20site.%20O%20que%20tem%20hoje%20no%20balc%C3%A3o%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div></div></section>
+<section class="loja"><div class="in"><span class="lab">A casa</span><h2>Av. Domingos Carmelingo Caló, 2849</h2>
+<div class="duo"><div data-entra="foto"><div class="pic"><img src="img/interior.jpg" alt="Por dentro da padaria, com balcões e prateleiras" loading="lazy"></div></div><div data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Fachada da padaria à noite, com o toldo laranja" loading="lazy"></div></div></div>
+<p>Balcão de vidro, prateleiras e mesinhas na calçada. Abre às 6h da manhã, de segunda a sábado.</p></div></section>
+<div class="frase"><p data-palavras>Do pão da manhã ao lanche da noite, a porta está aberta.</p></div>
+<section class="gal"><div class="in"><span class="lab" style="color:var(--lar-esc)">Galeria</span><h2>Um olhar pela casa</h2>
+<div class="gg"><div data-entra="foto"><div class="pic"><img src="img/noite.jpg" alt="Padaria iluminada à noite" loading="lazy"></div></div><div><img src="img/sand-b.jpg" alt="Sanduíche aberto, com ovo e carne" loading="lazy"></div><div><img src="img/prato.jpg" alt="Tigela com ovo e molho" loading="lazy"></div><div><img src="img/balcao.jpg" alt="Caixa e balcão" loading="lazy"></div><div><img src="img/porta.jpg" alt="Entrada da padaria" loading="lazy"></div></div></div></section>
+<section class="dep"><div class="in"><span class="lab">Clientes</span><h2>Quem deu 5 estrelas</h2><div class="dd"><figure><blockquote>“Muito gostoso, excelente atendimento!”</blockquote><figcaption>Marilene M. · no Google</figcaption></figure><figure><blockquote>“Atendimento nota 10 e produtos de qualidade...”</blockquote><figcaption>Anderson F. · no Google</figcaption></figure><figure><blockquote>“Lugar incrível”</blockquote><figcaption>Lorena A. · no Google</figcaption></figure></div></div></section>
+<section class="ped" id="pedido"><div class="in"><span class="lab">Monte o pedido</span><h2>Diga o que quer</h2>
+<form data-pedido="5514997660475" data-oi="Oi, Prestígio! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+<fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="sanduíche na chapa" checked>Sanduíche na chapa</label><label><input type="checkbox" value="prato com ovo e molho">Prato com ovo e molho</label><label><input type="checkbox" value="salgadinhos">Salgadinhos</label><label><input type="checkbox" value="doces">Doces</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Prestígio! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="bt" href="https://wa.me/5514997660475" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="duv"><div class="in"><span class="lab" style="color:var(--lar-esc)">Dúvidas</span><h2>Perguntas rápidas</h2>
+<details><summary>Como faço o pedido?</summary><p>Marque o que quer no "Monte o pedido" e toque em enviar: a mensagem já vai pronta para o WhatsApp da padaria.</p></details>
+<details><summary>Quanto custa?</summary><p>Pergunte no WhatsApp: o valor é passado na conversa.</p></details>
+<details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Que horas abrem?</summary><p>De segunda a sábado das 6h às 22h, e no domingo das 6h às 13h.</p></details>
+<details><summary>Dá para ir aí?</summary><p>Dá. Estamos na Av. Domingos Carmelingo Caló, 2849, Vila São José, em Ourinhos.</p></details></div></section>
+<footer class="hor" id="horario"><div class="in"><span class="lab">Horário e endereço</span><h2>Venha tomar um café</h2><div class="cx">
+<table><tr><td>Segunda a sábado</td><td>06:00 – 22:00</td></tr><tr><td>Domingo</td><td>06:00 – 13:00</td></tr></table>
+<div><address>Padaria e Confeitaria Prestígio<br>Av. Domingos Carmelingo Caló, 2849<br>Vila São José, Ourinhos - SP<br>(14) 99766-0475</address><a data-btn class="bt" href="https://wa.me/5514997660475" target="_blank" rel="noopener">Chamar no WhatsApp</a></div></div></div></footer>
+<a data-btn class="bt fixo" id="fixo" href="https://wa.me/5514997660475?text=Oi%2C%20Prest%C3%ADgio!%20Vim%20pelo%20site." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>var f=document.getElementById('fixo');addEventListener('scroll',function(){f.classList.toggle('on',scrollY>700)},{passive:true})</script>
+<script src="kit.js" defer></script><!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
